@@ -8,7 +8,7 @@
 Ecuador 🇪🇨. I'm keen on AI, machine learning, data science, competitive programming, and maths olympiad. 
 
 - 📫 How to reach me: Have you heard about Middle-earth?
-- ⚡ Fun fact: Any fact is fun.
+- ⚡ Fun fact: No fact is fun.
 
 If you want to know more about me, visit my LinkedIn profile:
 
