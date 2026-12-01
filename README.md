@@ -33,7 +33,7 @@ If you want to know more about me, visit my LinkedIn profile:
 <table>
   <tr>
     <td width="25%">
-      <img src="URL_IMAGEN" width="180">
+      <img src="TableroRandomizer.jpeg" width="180">
     </td>
     <td>
       <h3> Tres en raya interdimensional</h3>
@@ -53,7 +53,7 @@ If you want to know more about me, visit my LinkedIn profile:
   </tr>
   <tr>
     <td width="25%">
-      <img src="URL_IMAGEN" width="180">
+      <img src="DJKexample.png" width="300">
     </td>
     <td>
       <h3>DJK</h3>
@@ -69,7 +69,7 @@ If you want to know more about me, visit my LinkedIn profile:
   </tr>
   <tr>
     <td width="25%">
-      <img src="URL_IMAGEN" width="180">
+      <img src="RedHorizonexample.png" width="300">
     </td>
     <td>
       <h3>Red Horizon</h3>
