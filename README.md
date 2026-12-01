@@ -5,7 +5,7 @@
   <img alt="imagen 2026 11 20 145631942" src="imagen-2026-11-20-145631942.svg" width="300" align="center">
 </picture> </p>
 
-Ecuador 🇪🇨. I'm keen on AI, machine learning, data science, competitive programming, and maths olympiad. 
+Ecuador 🇪🇨. I'm keen on AI, machine learning, data science, competitive programming, and math olympiads. 
 
 - 📫 How to reach me: Have you heard about Middle-earth?
 - ⚡ Fun fact: No fact is fun.
