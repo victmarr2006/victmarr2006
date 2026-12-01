@@ -1,9 +1,9 @@
 ## Hi, I'm Víctor Marriott, computer science and engineering student👋👋👋
 
-<picture>
+<p align="center"> <picture>
   <source media="(prefers-color-scheme: dark)" srcset="imagen-2026-11-20-145631942.dark.svg">
   <img alt="imagen 2026 11 20 145631942" src="imagen-2026-11-20-145631942.svg" width="300" align="center">
-</picture>
+</picture> </p>
 
 Ecuador 🇪🇨. I'm keen on AI, machine learning, data science, competitive programming, and maths olympiad. 
 
