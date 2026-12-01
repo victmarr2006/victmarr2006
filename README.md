@@ -28,6 +28,66 @@ If you want to know more about me, visit my LinkedIn profile:
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="25%">
+      <img src="URL_IMAGEN" width="180">
+    </td>
+    <td>
+      <h3> Tres en raya interdimensional</h3>
+      <img src="https://img.shields.io/badge/Collaborative_Project-7C3AED">
+      <p>
+         A Tic-Tac-Toe game featuring 1v1 and bot game modes, with each bot using a different decision-making algorithm.
+      </p>
+      <p>
+        <b>Concepts:</b> Algorithms, Minimax, Game AI, Android Studio
+      </p>
+      <p>
+        <b>My Contributions:</b> Character design, environment design,
+        and character AI implementation for all but one character.
+      </p>
+      <a href="https://github.com/victmarr2006/Tres-en-Raya-Interdimensional">Explore Project</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="25%">
+      <img src="URL_IMAGEN" width="180">
+    </td>
+    <td>
+      <h3>DJK</h3>
+       <img src="https://img.shields.io/badge/Personal_Project-2563EB">
+      <p>
+        Route efficiency and disruption analysis using a weighted origin-destination matrix from an Excel spreadsheet, including node closure simulations.
+      </p>
+      <p>
+        <b>Concepts:</b> Data Structures, Discrete math, igraph 
+      </p>
+      <a href="https://github.com/victmarr2006/DJK">Explore Project</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="25%">
+      <img src="URL_IMAGEN" width="180">
+    </td>
+    <td>
+      <h3>Red Horizon</h3>
+      <img src="https://img.shields.io/badge/Collaborative_Project-7C3AED">
+      <p>
+        A realistic, narrative-driven 2D web video game about surviving five days at a base on Mars. Its goal is to teach children aged 8–12 about base management on other planets.
+      </p>
+      <p>
+        <b>Concepts:</b> NASA Datasets, Godot, 2D Game Development, UI/UX Design
+      </p>
+      <p>
+        <b>My Contributions:</b> Design and balancing of survival mechanics, gameplay mechanics, use of NASA datasets, UI/UX design. 
+      </p>
+      <a href="https://github.com/JULINHO-22/horizonte-rojo">Explore Project</a>
+    </td>
+  </tr>
+</table>
+
 ## :rocket: Github stats
 
 ![](https://streak-stats.demolab.com/?user=victmarr2006&theme=highcontrast&hide_border=false)
