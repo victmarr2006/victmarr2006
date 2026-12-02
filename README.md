@@ -46,7 +46,7 @@ If you want to know more about me, visit my LinkedIn profile:
       </p>
       <p>
         <b>My Contributions:</b> Character design, environment design,
-        and character AI implementation for all but one character.
+        and character AI implementation.
       </p>
       <a href="https://github.com/victmarr2006/Tres-en-Raya-Interdimensional">Explore Project</a>
     </td>
